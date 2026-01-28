@@ -1,0 +1,10 @@
+target/
+.mvn-cache/
+*.jar
+*.war
+*.ear
+*.class
+.idea
+*.iml
+.env
+.DS_Store
